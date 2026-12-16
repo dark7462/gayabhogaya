@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Crowfall Camera</string>
+	<key>CFBundleExecutable</key>
+	<string>local.crowfall.studio.v21.Camera</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.crowfall.studio.v21.Camera</string>
+	<key>CFBundleName</key>
+	<string>Crowfall Camera</string>
+	<key>CFBundlePackageType</key>
+	<string>SYSX</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.0</string>
+	<key>CFBundleSupportedPlatforms</key>
+	<array>
+		<string>MacOSX</string>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>CMIOExtension</key>
+	<dict>
+		<key>CMIOExtensionMachServiceName</key>
+		<string>LOCALBUILD.local.crowfall.studio.v21.Camera</string>
+	</dict>
+	<key>HostIdentifier</key>
+	<string>local.crowfall.studio.v21</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSSystemExtensionUsageDescription</key>
+	<string>Make Crowfall's processed video available as a camera in compatible apps.</string>
+</dict>
+</plist>
